@@ -1,0 +1,36 @@
+#list {
+    text-align: center;
+}
+ul:hover{
+box-shadow: 10px 10px 10px black;
+}
+    
+        li a {
+            font-size: 20px;
+            font-weight: bolder;
+            color: rgb(255, 62, 62);
+        }
+    
+        li a:hover {
+            color: rgb(252, 255, 100);
+        }
+         p{
+            box-shadow:10px 10px 10px black ;
+            padding: 50px 10px;
+        }
+                ul {
+                    list-style-type: none;
+                    position: sticky;
+                    top: 0;
+                }
+                h2 {
+                    color:rgb(180, 169, 255) ;
+                }
+                h1 {
+                   display: flex; 
+                   justify-content: center;
+                }
+                .food {
+                    display: flex;
+                }
+                 
